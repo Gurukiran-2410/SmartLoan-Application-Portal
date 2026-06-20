@@ -1,46 +1,16 @@
-SmartLoan – Loan Application Portal
+# React + Vite
 
-SmartLoan is a modern web-based Loan Application Portal developed to simulate a digital banking loan management system through a responsive and user-friendly interface. The application enables users to apply for different loan types, calculate EMI values, verify loan eligibility, and track application status within a single platform.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-The project is built as a Single Page Application (SPA) using React.js and Tailwind CSS, providing smooth navigation and dynamic interaction without full page reloads.
+Currently, two official plugins are available:
 
-⸻
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-🚀 Features
+## React Compiler
 
-* Loan Type Selection
-* EMI Calculator
-* Loan Eligibility Checker
-* Loan Application Form
-* Application Status Tracking
-* Login & Registration UI
-* Responsive Design
-* SPA Routing using React Router
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-⸻
+## Expanding the ESLint configuration
 
-🛠️ Technologies Used
-
-* React.js
-* Tailwind CSS
-* React Router DOM
-* JavaScript
-* LocalStorage
-
-⸻
-
-💡 Frontend Concepts Implemented
-
-* Component-Based Architecture
-* State Management using React Hooks
-* Routing in React
-* Form Validation
-* Responsive UI Design
-* Dynamic Content Rendering
-* Single Page Application (SPA)
-
-⸻
-
-📌 Project Objective
-
-The main objective of SmartLoan is to demonstrate modern frontend engineering concepts and simulate the workflow of a digital loan processing system in a simplified academic environment.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
